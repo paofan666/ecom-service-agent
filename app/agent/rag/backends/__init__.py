@@ -1,7 +1,7 @@
 """向量后端：抽象接口 + 两套实现（Numpy 手写 / Chroma 向量数据库）。
 
-教学目的：同一份知识库可在两种后端间切换，便于直观对比
-- 手写余弦（教学透明，零依赖，适合 < 1k chunks）
+目的：同一份知识库可在两种后端间切换，便于直观对比
+- 手写余弦（零依赖，适合 < 1k chunks）
 - 向量数据库（生产标配，HNSW/IVF 索引，支持亿级规模 + 元数据过滤 + 并发写入）
 
 通过 settings.rag_backend 选择，对上层 KnowledgeRetriever / search_knowledge 透明。
